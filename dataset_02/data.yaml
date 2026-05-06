@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 6
+names: ['Acaro_cristalino_avanzado', 'Acaro_cristalino_inicial', 'Acaro_cristalino_medio', 'Minador_avanzado', 'Minador_inicial', 'Minador_medio']
+
+roboflow:
+  workspace: aguacate-jgn91
+  project: deteccion-plagas-mio6m
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/aguacate-jgn91/deteccion-plagas-mio6m/dataset/4

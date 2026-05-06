@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 6
+names: ['Cercosporosis en Aguacate', 'Trioza_anceps', 'Tristesa_palto', 'antracnosis', 'cochinilla_espinosa', 'hoja']
+
+roboflow:
+  workspace: paltas233
+  project: enfermedades-en-la-palta-21m47
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/paltas233/enfermedades-en-la-palta-21m47/dataset/1
